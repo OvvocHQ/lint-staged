@@ -49,7 +49,7 @@
   },
   "dependencies": {
     "commander": "^14.0.3",
-    "listr2": "^9.0.5",
+    "listr2": "10.2.1",
     "picomatch": "^4.0.3",
     "string-argv": "^0.3.2",
     "tinyexec": "^1.0.4",
